@@ -1,0 +1,12 @@
+name = "sol-gecko-sentinel"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+CG_API_TIER = "demo"
+SOLANA_RPC_URL = "https://api.mainnet-beta.solana.com"
+SOLGECKO_OFFLINE = "0"
+
+# Optional CoinGecko API key: never commit secrets to wrangler.toml!
+# Set locally in .dev.vars or in production via:
+#   npx wrangler secret put CG_API_KEY

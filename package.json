@@ -1,0 +1,34 @@
+{
+  "name": "sol-gecko-sentinel",
+  "version": "1.0.0",
+  "description": "SolGecko Sentinel — Survivorship-Free Solana DEX Execution & LP Risk Engine powered by CoinGecko Onchain & Derivatives API + Solana RPC",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "solgecko-sentinel": "./bin/sentinel-cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/dev-server.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "SOLGECKO_OFFLINE=1 node --test test/sentinel.test.mjs",
+    "cli": "node bin/sentinel-cli.mjs",
+    "screenshots": "SOLGECKO_OFFLINE=1 node capture_screenshots.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "solana",
+    "coingecko",
+    "geckoterminal",
+    "dex-execution",
+    "impermanent-loss",
+    "raydium",
+    "orca",
+    "meteora",
+    "rwa",
+    "cloudflare-workers"
+  ],
+  "license": "MIT"
+}
